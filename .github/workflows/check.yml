@@ -22,7 +22,7 @@ jobs:
           mkdir -p /run/dbus
           dbus-daemon --system --fork
           /usr/lib/systemd/systemd-logind &
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             ~/.cache/shikomi
